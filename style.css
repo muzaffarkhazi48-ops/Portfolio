@@ -7,3 +7,6 @@ button,.btn{display:inline-block;padding:11px 16px;margin:4px;border:0;border-ra
 .split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}iframe{width:100%;height:75vh;border:0;border-radius:12px}.full{position:fixed;inset:0;height:100%;border-radius:0}
 .toast{position:fixed;bottom:16px;left:16px;right:16px;max-width:420px;padding:14px;background:#312e81;border-radius:10px;z-index:9}.scroll{overflow-x:auto}td,th{padding:8px;text-align:left;border-bottom:1px solid #333}.bar{display:block;height:8px;background:#f472b6;border-radius:8px}#url{overflow-wrap:anywhere}
 @media(prefers-reduced-motion){*{animation:none!important;transition:none!important}}
+body{background:radial-gradient(circle at 15% 10%,#22c3ff40,#0000 40%),radial-gradient(circle at 85% 80%,#ff4d8d40,#0000 40%),#070a18 fixed}
+.glass{background:linear-gradient(135deg,#ffffff24,#ffffff08);border-radius:24px;backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px 1px #ffffff50,0 12px 40px #0006;animation:rise .6s both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+button,.btn{border-radius:30px;background:linear-gradient(90deg,#22c3ff,#ff4d8d);color:#fff}
