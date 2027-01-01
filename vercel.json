@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/:u([a-z0-9_-]{3,20})","destination":"/portfolio.html"}]}
